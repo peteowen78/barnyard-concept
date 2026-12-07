@@ -20,6 +20,8 @@
   .brand .pod{height:20px;width:auto}
   header{padding:72px 0 44px}
   h1{font-size:clamp(38px,6.4vw,72px);line-height:1.02;letter-spacing:-.03em;font-weight:800;margin:0 0 22px;max-width:14ch}
+  .sitelink{margin:18px 0 0;font-size:17px;color:var(--soft)}
+  .sitelink a{color:var(--ink);font-weight:700;overflow-wrap:anywhere}
   .lede{font-size:21px;color:var(--soft);max-width:54ch;margin:0}
   .routes{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:0 0 88px}
   .routes.one{grid-template-columns:1fr;max-width:540px}
@@ -81,6 +83,7 @@
 <header>
   <h1>Ideas for Barnyard</h1>
   <p class="lede">We spent some time with your current website and put together two things for you to look at: a plain-English check of how easily people and AI assistants can find you online, and a design concept for a new website.</p>
+  <p class="sitelink">Your current website: <a href="https://www.barnyardcheshire.co.uk/" target="_blank" rel="noopener noreferrer nofollow">www.barnyardcheshire.co.uk</a></p>
 </header>
 
 <div class="routes two">
@@ -92,16 +95,16 @@
     </a>
     <a class="route dark" href="#designs">
       <span class="kicker">Design</span>
-      <strong>Three design ideas</strong>
-      <span class="rtext">Three different ways your new website could look. Each one is a working homepage you can scroll through.</span>
-      <span class="go">See the designs</span>
+      <strong>A design concept</strong>
+      <span class="rtext">A working homepage showing how your new website could look.</span>
+      <span class="go">See the design</span>
     </a>
 </div>
 
 <section id="designs">
-  <h2>Three design ideas</h2>
-  <p class="sub">Open any of them to scroll through the whole page. Nothing here is final, and nothing on your current website has been changed.</p>
-  <div class="grid ">
+  <h2>A design concept</h2>
+  <p class="sub">Open it to scroll through the whole page. Nothing here is final, and nothing on your current website has been changed.</p>
+  <div class="grid single">
     <article class="design">
       <a class="shot" href="design.html"><img src="designs/thumb-1.jpg" alt="The first screen of Barnyard concept" width="960" height="600" loading="lazy"></a>
       <div class="dtext">
@@ -110,22 +113,28 @@
         <p class="links"><a class="btn" href="design.html">Open this design</a><a class="ghost" href="dog-den.html">Dog Den page</a><a class="ghost" href="delivery.html">Delivery page</a></p>
       </div>
     </article>
-    <article class="design">
-      <a class="shot" href="designs/directions-fun.html"><img src="designs/thumb-2.jpg" alt="The first screen of Three looks with the fun kept in" width="960" height="600" loading="lazy"></a>
-      <div class="dtext">
-        <h3>Three looks with the fun kept in</h3>
-        <p>One board with three options that keep your animals: The Whole Gang, Serious feed and silly animals, and Animal Noises.</p>
-        <p class="links"><a class="btn" href="designs/directions-fun.html">Open this design</a></p>
-      </div>
-    </article>
-    <article class="design">
-      <a class="shot" href="designs/directions.html"><img src="designs/thumb-3.jpg" alt="The first screen of Three first looks" width="960" height="600" loading="lazy"></a>
-      <div class="dtext">
-        <h3>Three first looks</h3>
-        <p>One board with three options: The Feed Merchant, Muddy Boots, and Field and Stable.</p>
-        <p class="links"><a class="btn" href="designs/directions.html">Open this design</a></p>
-      </div>
-    </article>
+  </div>
+</section>
+
+<section class="ideas" id="ideas">
+  <h2>How AI and automation could help</h2>
+  <p class="sub">Beyond the website: a few ideas for saving time and growing Barnyard with AI and automated systems. Each would be built around how you already work, and we are happy to talk any of them through.</p>
+  <div class="idea-list">
+      <div class="idea"><h3>Ask Barnyard</h3><p>An AI assistant on the website that helps a customer find the right product from what you stock, for the animal they keep. Anything about an animal&#x27;s health is passed straight to your team.</p></div>
+      <div class="idea"><h3>Never run out of feed</h3><p>Customers set up repeat delivery for feed, hay and bedding, and get a reminder before it is due, based on how many animals they keep. Regular orders for the shop, one less job for the customer.</p></div>
+      <div class="idea"><h3>A thank you after every play session</h3><p>The Dog Den already takes bookings online. After each visit, the owner automatically gets a thank you, the next sessions for their dog&#x27;s size or breed group, and this week&#x27;s offer in the shop next door. It turns one visit into a habit, and it runs itself.</p></div>
+      <div class="idea"><h3>Offers sent to the right customers</h3><p>Your special offers change all the time. Each customer says which animals they keep, and the week&#x27;s offers go to them automatically: bedding and feed offers to horse owners, treats and toys to dog owners. Nobody gets offers for an animal they do not have.</p></div>
+  </div>
+</section>
+
+<section class="ideas" id="security">
+  <h2>Your website&#x27;s security is in good shape</h2>
+  <p class="sub">While we were looking at your website we also checked the security basics, and it is good news. This was a look from the outside only, at what any visitor&#x27;s browser can see, not a full security test.</p>
+  <div class="idea-list">
+      <div class="idea"><h3>A secure connection on every page</h3><p>Every page loads over a secure, encrypted connection, the padlock in the address bar. Anyone who follows an old, unsecured link is moved to the secure version automatically.</p></div>
+      <div class="idea"><h3>Browsers are told to stay secure</h3><p>Your site tells browsers to always use the secure connection, so a visitor cannot be quietly dropped onto an unsecured copy of it.</p></div>
+      <div class="idea"><h3>Updates are looked after for you</h3><p>The site runs on Wix, which handles the security updates behind the scenes. There is no software for you to keep patched.</p></div>
+      <div class="idea"><h3>Nothing for you to fix</h3><p>We found no security problems that need your attention. Nothing here needs to change.</p></div>
   </div>
 </section>
 </div>
